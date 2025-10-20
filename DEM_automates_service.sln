@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36603.0 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DEM_automates_service", "DEM_automates_service\DEM_automates_service.csproj", "{FB14AC20-DD3B-45AA-A424-9E4142A3CCD6}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HL7_Automates_Controler", "HL7_Automates_Controler\HL7_Automates_Controler.csproj", "{34729E5D-5D19-4B11-A855-88B2CB3452BD}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{FB14AC20-DD3B-45AA-A424-9E4142A3CCD6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FB14AC20-DD3B-45AA-A424-9E4142A3CCD6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FB14AC20-DD3B-45AA-A424-9E4142A3CCD6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{34729E5D-5D19-4B11-A855-88B2CB3452BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34729E5D-5D19-4B11-A855-88B2CB3452BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34729E5D-5D19-4B11-A855-88B2CB3452BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34729E5D-5D19-4B11-A855-88B2CB3452BD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
